@@ -1,6 +1,6 @@
 # Week 3 – Train Two Models: Titanic Survival Prediction Using Machine Learning
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb)
 
 ## Project Overview
 This module implements **Week 3 – Train Two Models** (*Titanic Survival Prediction Using Machine Learning*) for the **Yuva Intern Machine Learning Winter Internship**. Continuing directly from Week 1's Exploratory Data Analysis and Week 2's preprocessing pipeline, this project trains, evaluates, and compares **Logistic Regression** and **Random Forest Classifier** on the **Titanic Passenger Dataset**.
@@ -78,7 +78,7 @@ This module implements **Week 3 – Train Two Models** (*Titanic Survival Predic
 
 ## Notebook Link
 - **GitHub Notebook:** [Week3_Titanic_Survival_Prediction_Two_Models.ipynb](notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb)
-- **Google Colab:** https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb
+- **Google Colab:** https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb
 
 ---
 

@@ -1,8 +1,8 @@
 # Yuva Intern – Machine Learning Winter Internship (Titanic Project)
 
-[![Week 1 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/notebooks/Week1_Machine_Learning_Data_Exploration.ipynb)
-[![Week 2 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb)
-[![Week 3 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb)
+[![Week 1 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/notebooks/Week1_Machine_Learning_Data_Exploration.ipynb)
+[![Week 2 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb)
+[![Week 3 Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb)
 
 ## Project Overview
 This repository tracks the end-to-end **Machine Learning Winter Internship** tasks completed for **Yuva Intern** using the **Titanic Passenger Dataset** (`https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv`).
@@ -25,9 +25,9 @@ This repository tracks the end-to-end **Machine Learning Winter Internship** tas
 
 | Week | Task | Folder / README | Jupyter Notebook | Google Colab | Technical Report |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Week 1** | Explore a Dataset (EDA & Visualization) | [Root](.) | [Week 1 Notebook](notebooks/Week1_Machine_Learning_Data_Exploration.ipynb) | [Open Week 1 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/notebooks/Week1_Machine_Learning_Data_Exploration.ipynb) | [Week 1 Report (.docx)](report/Week1_Machine_Learning_Internship_Report.docx) |
-| **Week 2** | Prepare the Data (Preprocessing & Feature Selection) | [Week2_Data_Preprocessing](Week2_Data_Preprocessing/README.md) | [Week 2 Notebook](Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb) | [Open Week 2 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb) | [Week 2 Report (.docx)](Week2_Data_Preprocessing/report/Week2_Data_Preprocessing_Report.docx) |
-| **Week 3** | Train Two Models (Logistic Regression & Random Forest) | [Week3_Model_Training](Week3_Model_Training/README.md) | [Week 3 Notebook](Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb) | [Open Week 3 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb) | [Week 3 Report (.docx)](Week3_Model_Training/report/Week3_Model_Training_Report.docx) |
+| **Week 1** | Explore a Dataset (EDA & Visualization) | [Root](.) | [Week 1 Notebook](notebooks/Week1_Machine_Learning_Data_Exploration.ipynb) | [Open Week 1 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/notebooks/Week1_Machine_Learning_Data_Exploration.ipynb) | [Week 1 Report (.docx)](report/Week1_Machine_Learning_Internship_Report.docx) |
+| **Week 2** | Prepare the Data (Preprocessing & Feature Selection) | [Week2_Data_Preprocessing](Week2_Data_Preprocessing/README.md) | [Week 2 Notebook](Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb) | [Open Week 2 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb) | [Week 2 Report (.docx)](Week2_Data_Preprocessing/report/Week2_Data_Preprocessing_Report.docx) |
+| **Week 3** | Train Two Models (Logistic Regression & Random Forest) | [Week3_Model_Training](Week3_Model_Training/README.md) | [Week 3 Notebook](Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb) | [Open Week 3 in Colab](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week3_Model_Training/notebooks/Week3_Titanic_Survival_Prediction_Two_Models.ipynb) | [Week 3 Report (.docx)](Week3_Model_Training/report/Week3_Model_Training_Report.docx) |
 
 ---
 
@@ -113,8 +113,8 @@ See [Week3_Model_Training/README.md](Week3_Model_Training/README.md) for confusi
 
 ## How to Run Locally
 ```bash
-git clone https://github.com/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1.git
-cd YuvaIntern-Machine-Learning-Week1
+git clone https://github.com/bharathloganathan451-rgb/YuvaIntern-Machine-Learning.git
+cd YuvaIntern-Machine-Learning
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 # macOS/Linux: source .venv/bin/activate

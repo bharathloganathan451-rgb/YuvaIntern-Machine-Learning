@@ -1,6 +1,6 @@
 # Week 2 – Prepare the Data: Titanic Dataset Data Preprocessing and Feature Selection
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb)
 
 ## Project Overview
 This folder contains the complete implementation, executed Jupyter / Google Colab notebook, preprocessing visualizations, and technical internship report for **Week 2 – Prepare the Data** of the **Yuva Intern Machine Learning Winter Internship**.
@@ -78,7 +78,7 @@ Building on Week 1's Exploratory Data Analysis, this module implements a leakage
 
 ## Notebook Link
 - **GitHub Notebook:** [Week2_Data_Preprocessing_and_Feature_Selection.ipynb](notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb)
-- **Google Colab:** https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning-Week1/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb
+- **Google Colab:** https://colab.research.google.com/github/bharathloganathan451-rgb/YuvaIntern-Machine-Learning/blob/main/Week2_Data_Preprocessing/notebooks/Week2_Data_Preprocessing_and_Feature_Selection.ipynb
 
 ---
 
